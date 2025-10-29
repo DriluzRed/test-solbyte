@@ -213,7 +213,7 @@ class ElementController extends Controller
 
         // Eliminar imágenes de galería
         foreach ($element->images as $image) {
-            Storage::disk('public')->delete($image->image_path);
+            Storage::disk('public')->delete($image->image_url);
             $image->delete();
         }
 
